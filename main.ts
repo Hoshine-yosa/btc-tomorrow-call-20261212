@@ -1,7 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// Revised: real Friday flush low and today's high replace the Sunday ETF flow.
 const entry =
-  "BTC closes tomorrow at $48,240: crowded extreme-fear shorts under $47,650 squeeze as $146M in spot-ETF inflows meets thin Sunday offers.";
+  "BTC closes tomorrow at $48,540: shorts who chased Friday's $45,649 flush get squeezed through today's $47,857 high into thin Sunday books.";
 
 const outputDir = process.env.OUTPUT_DIR || "/output";
 mkdirSync(outputDir, { recursive: true });
